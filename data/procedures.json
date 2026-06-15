@@ -1,0 +1,356 @@
+[
+{
+"id": "procedure_inscription_administrative",
+"title": "Inscription administrative",
+"category": "registration",
+"description_fr": "Procédure permettant à un nouvel étudiant de finaliser son inscription administrative auprès de la faculté.",
+"description_en": "Procedure allowing a new student to complete administrative registration at the faculty.",
+"target_students": "Nouveaux étudiants admis",
+"required_documents": [
+"Copie de la CIN",
+"Baccalauréat original ou diplôme requis",
+"Copies certifiées du diplôme",
+"Photos d'identité",
+"Fiche d'inscription",
+"Reçu d'assurance étudiante"
+],
+"steps": [
+"Préparer tous les documents demandés.",
+"Se présenter au Service de Scolarité pendant les horaires d'ouverture.",
+"Déposer le dossier d'inscription.",
+"Vérifier les informations personnelles avec l'agent administratif.",
+"Récupérer le reçu de dépôt du dossier.",
+"Attendre la confirmation finale de l'inscription."
+],
+"service_id": "service_scolarite",
+"location_id": "scolarite_office",
+"deadline": "Pendant la période officielle d'inscription annoncée par l'établissement",
+"fees": "Selon les frais fixés par l'établissement",
+"processing_time": "1 à 3 jours ouvrables",
+"output_document": "Confirmation d'inscription",
+"keywords": [
+"inscription",
+"nouveau étudiant",
+"dossier inscription",
+"administrative registration",
+"scolarité"
+],
+"notes": "Cette procédure est simulée pour le prototype UniGuide.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_reinscription",
+"title": "Réinscription annuelle",
+"category": "registration",
+"description_fr": "Procédure permettant aux anciens étudiants de renouveler leur inscription pour une nouvelle année universitaire.",
+"description_en": "Procedure allowing returning students to renew their registration for a new academic year.",
+"target_students": "Anciens étudiants",
+"required_documents": [
+"Carte étudiant",
+"Copie de la CIN",
+"Reçu d'assurance étudiante",
+"Formulaire de réinscription",
+"Ancien relevé de notes si demandé"
+],
+"steps": [
+"Télécharger ou récupérer le formulaire de réinscription.",
+"Remplir le formulaire avec les informations correctes.",
+"Préparer les documents demandés.",
+"Déposer le dossier au Service de Scolarité.",
+"Vérifier la validation de la réinscription.",
+"Récupérer la nouvelle carte étudiant ou l'attestation de réinscription si disponible."
+],
+"service_id": "service_scolarite",
+"location_id": "scolarite_office",
+"deadline": "Avant le début officiel des cours",
+"fees": "Selon les frais fixés par l'établissement",
+"processing_time": "1 à 2 jours ouvrables",
+"output_document": "Confirmation de réinscription",
+"keywords": [
+"réinscription",
+"renouveler inscription",
+"année universitaire",
+"ancien étudiant",
+"scolarité"
+],
+"notes": "Les dates exactes doivent être communiquées par l'administration.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_attestation_scolarite",
+"title": "Demande d'attestation de scolarité",
+"category": "document_request",
+"description_fr": "Procédure pour obtenir une attestation prouvant que l'étudiant est inscrit à la faculté.",
+"description_en": "Procedure to obtain a certificate proving that the student is registered at the faculty.",
+"target_students": "Tous les étudiants inscrits",
+"required_documents": [
+"Carte étudiant",
+"CIN"
+],
+"steps": [
+"Préparer la carte étudiant et la CIN.",
+"Se présenter au Service de Scolarité.",
+"Remplir la demande si nécessaire.",
+"Déposer la demande auprès de l'agent administratif.",
+"Revenir récupérer l'attestation après traitement."
+],
+"service_id": "service_scolarite",
+"location_id": "scolarite_office",
+"deadline": null,
+"fees": "Gratuit",
+"processing_time": "1 à 2 jours ouvrables",
+"output_document": "Attestation de scolarité",
+"keywords": [
+"attestation",
+"attestation de scolarité",
+"certificat de scolarité",
+"document",
+"scolarité"
+],
+"notes": "L'étudiant doit vérifier que les informations sur l'attestation sont correctes.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_releve_notes",
+"title": "Demande de relevé de notes",
+"category": "document_request",
+"description_fr": "Procédure pour demander un relevé de notes officiel.",
+"description_en": "Procedure to request an official transcript.",
+"target_students": "Étudiants ayant validé au moins un semestre",
+"required_documents": [
+"Carte étudiant",
+"CIN",
+"Demande écrite si exigée"
+],
+"steps": [
+"Préparer la carte étudiant et la CIN.",
+"Se présenter au Service de Scolarité.",
+"Indiquer le semestre ou l'année concernée.",
+"Déposer la demande.",
+"Récupérer le relevé de notes après traitement."
+],
+"service_id": "service_scolarite",
+"location_id": "scolarite_office",
+"deadline": null,
+"fees": "Gratuit",
+"processing_time": "2 à 5 jours ouvrables",
+"output_document": "Relevé de notes",
+"keywords": [
+"relevé",
+"relevé de notes",
+"notes",
+"transcript",
+"scolarité",
+"semestre"
+],
+"notes": "La disponibilité peut dépendre de la validation officielle des résultats.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_carte_etudiant",
+"title": "Demande ou remplacement de carte étudiant",
+"category": "student_card",
+"description_fr": "Procédure pour demander une carte étudiant ou remplacer une carte perdue.",
+"description_en": "Procedure to request a student card or replace a lost card.",
+"target_students": "Tous les étudiants inscrits",
+"required_documents": [
+"CIN",
+"Photo d'identité",
+"Attestation de perte en cas de perte",
+"Ancienne carte en cas de remplacement"
+],
+"steps": [
+"Préparer les documents nécessaires.",
+"Se présenter au Service de Scolarité.",
+"Déclarer s'il s'agit d'une première demande ou d'un remplacement.",
+"Déposer la demande.",
+"Récupérer la carte étudiant après impression."
+],
+"service_id": "service_scolarite",
+"location_id": "scolarite_office",
+"deadline": null,
+"fees": "Gratuit pour la première demande, frais possibles en cas de remplacement",
+"processing_time": "3 à 7 jours ouvrables",
+"output_document": "Carte étudiant",
+"keywords": [
+"carte étudiant",
+"student card",
+"perte carte",
+"remplacement carte",
+"badge étudiant"
+],
+"notes": "La carte étudiant est nécessaire pour plusieurs services comme la bibliothèque.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_convention_stage",
+"title": "Demande de convention de stage",
+"category": "internship",
+"description_fr": "Procédure permettant à un étudiant d'obtenir une convention officielle avant de commencer un stage.",
+"description_en": "Procedure allowing a student to obtain an official internship agreement before starting an internship.",
+"target_students": "Étudiants ayant trouvé un stage",
+"required_documents": [
+"Carte étudiant",
+"CIN",
+"Informations de l'entreprise",
+"Sujet du stage",
+"Période du stage",
+"Nom de l'encadrant professionnel",
+"Nom de l'encadrant académique si disponible"
+],
+"steps": [
+"Rassembler les informations de l'entreprise d'accueil.",
+"Remplir le formulaire de convention de stage.",
+"Déposer la demande au Service des Stages.",
+"Faire vérifier les informations par le service.",
+"Faire signer la convention par la faculté.",
+"Faire signer la convention par l'entreprise.",
+"Conserver une copie signée par toutes les parties."
+],
+"service_id": "service_stages",
+"location_id": "admin_office",
+"deadline": "Avant le début du stage",
+"fees": "Gratuit",
+"processing_time": "3 à 5 jours ouvrables",
+"output_document": "Convention de stage",
+"keywords": [
+"stage",
+"convention",
+"entreprise",
+"internship",
+"PFE",
+"service stages"
+],
+"notes": "Le stage ne doit pas commencer avant la validation de la convention.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_reclamation_examen",
+"title": "Réclamation après examen",
+"category": "exam",
+"description_fr": "Procédure permettant à un étudiant de déposer une réclamation concernant une note ou un résultat d'examen.",
+"description_en": "Procedure allowing a student to submit a complaint about an exam grade or result.",
+"target_students": "Étudiants concernés par les résultats publiés",
+"required_documents": [
+"Carte étudiant",
+"CIN",
+"Formulaire de réclamation",
+"Informations sur le module concerné"
+],
+"steps": [
+"Vérifier le résultat publié.",
+"Respecter le délai de réclamation annoncé.",
+"Remplir le formulaire de réclamation.",
+"Déposer la réclamation au Bureau des Examens.",
+"Attendre la réponse officielle après vérification."
+],
+"service_id": "service_examens",
+"location_id": "exam_office",
+"deadline": "Généralement 48h à 72h après l'affichage des résultats",
+"fees": "Gratuit",
+"processing_time": "Selon le calendrier du Bureau des Examens",
+"output_document": "Réponse à la réclamation",
+"keywords": [
+"réclamation",
+"examen",
+"note",
+"résultat",
+"rattrapage",
+"bureau examens"
+],
+"notes": "Les réclamations hors délai peuvent être refusées.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_reservation_salle_travail",
+"title": "Réservation d'une salle de travail",
+"category": "library",
+"description_fr": "Procédure pour réserver une salle de travail en groupe à la bibliothèque.",
+"description_en": "Procedure to reserve a group study room in the library.",
+"target_students": "Groupes d'étudiants",
+"required_documents": [
+"Carte étudiant",
+"Liste des membres du groupe",
+"Créneau souhaité"
+],
+"steps": [
+"Choisir un créneau disponible.",
+"Se présenter à la Bibliothèque Centrale.",
+"Donner les informations du groupe.",
+"Présenter la carte étudiant du responsable du groupe.",
+"Recevoir la confirmation de réservation."
+],
+"service_id": "service_bibliotheque",
+"location_id": "library_main",
+"deadline": "Réservation recommandée au moins 24h à l'avance",
+"fees": "Gratuit",
+"processing_time": "Confirmation immédiate si le créneau est disponible",
+"output_document": "Confirmation de réservation",
+"keywords": [
+"réserver salle",
+"salle de travail",
+"bibliothèque",
+"travail groupe",
+"study room"
+],
+"notes": "La salle peut être annulée si le groupe ne se présente pas à l'heure.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+},
+{
+"id": "procedure_activation_compte",
+"title": "Activation du compte étudiant",
+"category": "digital_service",
+"description_fr": "Procédure pour activer ou récupérer l'accès au compte numérique étudiant.",
+"description_en": "Procedure to activate or recover access to the student digital account.",
+"target_students": "Nouveaux étudiants et étudiants ayant un problème d'accès",
+"required_documents": [
+"Carte étudiant",
+"CIN",
+"Adresse email personnelle",
+"Numéro d'inscription"
+],
+"steps": [
+"Préparer la carte étudiant et la CIN.",
+"Se présenter au Support Numérique.",
+"Indiquer le problème rencontré.",
+"Vérifier l'identité de l'étudiant.",
+"Recevoir les instructions d'activation ou de réinitialisation.",
+"Tester l'accès avant de quitter le service si possible."
+],
+"service_id": "service_support_numerique",
+"location_id": "lab_C001",
+"deadline": null,
+"fees": "Gratuit",
+"processing_time": "Immédiat à 24h",
+"output_document": "Accès au compte étudiant",
+"keywords": [
+"compte étudiant",
+"activation compte",
+"mot de passe",
+"email académique",
+"wifi",
+"support numérique"
+],
+"notes": "Ne jamais partager son mot de passe avec d'autres personnes.",
+"source": "synthetic_demo_data",
+"is_official": false,
+"last_updated": "2026-06-14"
+}
+]
+
